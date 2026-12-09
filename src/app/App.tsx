@@ -29,19 +29,19 @@ export default function App() {
       <SkillsSection />
       <ProjectsSection
         id="projects"
-        title="My Class Projects"
-        subtitle="A collection of class work I'm proud of ✨"
-        icon={<Star size={28} className="text-[#c4a57b]" />}
-        projects={CLASS_PROJECTS}
-        columns={3}
-      />
-      <ProjectsSection
-        id="featured-projects"
         title="Final Year Project & Internship Project"
         subtitle="Key academic and industry experience highlights ✨"
         icon={<Briefcase size={28} className="text-[#c4a57b]" />}
         projects={MAJOR_PROJECTS}
         columns={2}
+      />
+      <ProjectsSection
+        id="class-projects"
+        title="My Class Projects"
+        subtitle="A collection of class work I'm proud of ✨"
+        icon={<Star size={28} className="text-[#c4a57b]" />}
+        projects={CLASS_PROJECTS}
+        columns={3}
         withBackground
       />
       <EducationSection />
